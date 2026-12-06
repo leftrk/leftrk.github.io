@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
   <div class="site-shell">
@@ -42,31 +42,36 @@
     </header>
 
     <main id="top">
-      <!-- First Screen: Generous Whitespace & Minimal Copy -->
+      <!-- First Screen: Exact /pin-style 100dvh centered hero with pure black breathing room -->
       <section class="overview-hero">
-        <div class="container">
-          <div class="hero-lead">
-            <h1 class="overview-title reveal" data-i18n="hero.title">极简 macOS 工具。</h1>
-            <p class="overview-subtitle reveal" data-i18n="hero.subtitle">
-              三款原生应用，统一通过 Homebrew 分发。
-            </p>
+        <div class="hero-content">
+          <h1 class="overview-title reveal" data-i18n="hero.title">极简 macOS 工具。</h1>
+          <p class="overview-subtitle reveal" data-i18n="hero.subtitle">三款原生应用，统一通过 Homebrew 分发。</p>
+          <p class="hero-description reveal" data-i18n="hero.desc">
+            TypeBack、ontop 与 Wordroot —— 经 Apple 签名公证，没有常驻更新后台，一条命令完成安装与升级。
+          </p>
 
-            <div class="hero-tap-row reveal">
-              <div class="brew-box compact">
-                <span class="prompt" aria-hidden="true">$</span>
-                <code>brew tap leftrk/tap</code>
-              </div>
-              <button
-                type="button"
-                class="btn-primary btn-copy"
-                data-copy="brew tap leftrk/tap"
-              >
-                <span class="btn-label" data-i18n="hero.copyTap">复制源命令</span>
-              </button>
+          <div class="hero-tap-row reveal">
+            <div class="brew-box compact">
+              <span class="prompt" aria-hidden="true">$</span>
+              <code>brew tap leftrk/tap</code>
             </div>
+            <button
+              type="button"
+              class="btn-primary btn-copy"
+              data-copy="brew tap leftrk/tap"
+            >
+              <span class="btn-label" data-i18n="hero.copyTap">复制源命令</span>
+            </button>
           </div>
+        </div>
+      </section>
 
-          <!-- Quiet 3-App Row -->
+      <hr class="section-divider">
+
+      <!-- Quiet 3-App Directory Section (below the fold) -->
+      <section class="products-directory">
+        <div class="container">
           <div class="app-index-grid reveal">
             <a href="#typeback" class="index-card">
               <div class="app-icon-frame small">
@@ -553,6 +558,6 @@
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>

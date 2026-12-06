@@ -3,6 +3,7 @@ const I18N = {
     docTitle: 'leftrk — macOS 工具集',
     'hero.title': '极简 macOS 工具。',
     'hero.subtitle': '三款原生应用，统一通过 Homebrew 分发。',
+    'hero.desc': 'TypeBack、ontop 与 Wordroot —— 经 Apple 签名公证，没有常驻更新后台，一条命令完成安装与升级。',
     'hero.copyTap': '复制源命令',
     'cards.typeback': '输入法指示环与自动回切英文',
     'cards.ontop': '把任意窗口固定在最上层',
@@ -85,7 +86,8 @@ const I18N = {
   en: {
     docTitle: 'leftrk — macOS Utilities',
     'hero.title': 'Minimal macOS utilities.',
-    'hero.subtitle': 'Three native apps, distributed via one Homebrew tap.',
+    'hero.subtitle': 'Three native apps, distributed via Homebrew.',
+    'hero.desc': 'TypeBack, ontop, and Wordroot — signed, notarized, and maintained cleanly through one Homebrew tap.',
     'hero.copyTap': 'Copy tap command',
     'cards.typeback': 'Input source indicator & auto-switch to English',
     'cards.ontop': 'Keep any window always on top',
