@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>leftrk — macOS 效率工具 · Homebrew 统一分发</title>
+  <meta name="description" content="TypeBack、ontop、Wordroot —— 三款原生 macOS 工具，经 Apple 签名公证，统一通过 Homebrew Tap (leftrk/tap) 分发。">
+  <meta property="og:title" content="leftrk — macOS 效率工具">
+  <meta property="og:description" content="TypeBack、ontop、Wordroot，三款原生 macOS 工具，统一由 brew install --cask leftrk/tap/<app> 安装与升级。">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/typeback-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <!-- Minimal Header -->
+    <header class="page-header">
+      <div class="header-inner">
+        <a href="#top" class="brand-mark" aria-label="leftrk home">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-name">leftrk</span>
+        </a>
+        <nav class="header-nav" aria-label="主导航">
+          <a href="#typeback">TypeBack</a>
+          <a href="#ontop">ontop</a>
+          <a href="#wordroot">Wordroot</a>
+          <a href="#homebrew">Homebrew</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Unified Overview Hero -->
+      <section class="overview-hero">
+        <div class="container">
+          <div class="eyebrow reveal">macOS Utilities · Apple Silicon · Homebrew Cask</div>
+          <h1 class="overview-title reveal">三款原生小工具，<br>一条 Homebrew 源。</h1>
+          <p class="overview-subtitle reveal">
+            经 Apple 签名公证的极简 macOS 工具集。没有自动更新常驻后台，统一通过
+            <code>leftrk/tap</code> 安装与升级。
+          </p>
+
+          <!-- Unified Tap Bar -->
+          <div class="double-bezel tap-bar-bezel reveal">
+            <div class="bezel-core tap-bar">
+              <div class="tap-command-wrap">
+                <span class="prompt" aria-hidden="true">$</span>
+                <code class="tap-command" id="all-cmd">brew tap leftrk/tap &amp;&amp; brew install --cask typeback ontop wordroot</code>
+              </div>
+              <button
+                type="button"
+                class="btn-primary btn-copy"
+                data-copy="brew tap leftrk/tap && brew install --cask typeback ontop wordroot"
+              >
+                <span class="btn-label">复制全部安装</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 3-App Overview Cards -->
+          <div class="app-index-grid reveal">
+            <article class="double-bezel index-card-bezel">
+              <div class="bezel-core index-card">
+                <a href="#typeback" class="index-card-head">
+                  <div class="app-icon-frame small">
+                    <img src="assets/typeback-icon.png" alt="TypeBack 图标" width="56" height="56">
+                  </div>
+                  <div class="index-card-meta">
+                    <div class="index-card-title-row">
+                      <h2>TypeBack</h2>
+                      <span class="ver-pill">v3.0.0</span>
+                    </div>
+                    <p class="req-line">macOS 14+ · Apple Silicon</p>
+                  </div>
+                </a>
+                <p class="index-card-desc">浮动输入法指示环，中文输入停顿超时自动回切英文，或快捷键一键切回。</p>
+                <div class="index-card-actions">
+                  <button
+                    type="button"
+                    class="cmd-chip"
+                    data-copy="brew install --cask leftrk/tap/typeback"
+                    title="点击复制 Homebrew 安装命令"
+                  >
+                    <code>brew install --cask leftrk/tap/typeback</code>
+                    <span class="chip-state">复制</span>
+                  </button>
+                  <a href="#typeback" class="card-jump">详情 ↓</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="double-bezel index-card-bezel">
+              <div class="bezel-core index-card">
+                <a href="#ontop" class="index-card-head">
+                  <div class="app-icon-frame small">
+                    <img src="assets/ontop-icon.png" alt="ontop 图标" width="56" height="56">
+                  </div>
+                  <div class="index-card-meta">
+                    <div class="index-card-title-row">
+                      <h2>ontop</h2>
+                      <span class="ver-pill">v1.0.0</span>
+                    </div>
+                    <p class="req-line">macOS 15+ · Apple Silicon</p>
+                  </div>
+                </a>
+                <p class="index-card-desc">通过系统录屏镜像将任意窗口画面固定在最上层，点一下透传操作真窗。</p>
+                <div class="index-card-actions">
+                  <button
+                    type="button"
+                    class="cmd-chip"
+                    data-copy="brew install --cask leftrk/tap/ontop"
+                    title="点击复制 Homebrew 安装命令"
+                  >
+                    <code>brew install --cask leftrk/tap/ontop</code>
+                    <span class="chip-state">复制</span>
+                  </button>
+                  <a href="#ontop" class="card-jump">详情 ↓</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="double-bezel index-card-bezel">
+              <div class="bezel-core index-card">
+                <a href="#wordroot" class="index-card-head">
+                  <div class="app-icon-frame small">
+                    <img src="assets/wordroot-icon.png" alt="Wordroot 图标" width="56" height="56">
+                  </div>
+                  <div class="index-card-meta">
+                    <div class="index-card-title-row">
+                      <h2>Wordroot</h2>
+                      <span class="ver-pill">v17.0</span>
+                    </div>
+                    <p class="req-line">macOS 13+ · Apple Silicon</p>
+                  </div>
+                </a>
+                <p class="index-card-desc">完全离线的原生英汉词典，内置 16.7 万词条、词根词源网络与音节切分。</p>
+                <div class="index-card-actions">
+                  <button
+                    type="button"
+                    class="cmd-chip"
+                    data-copy="brew install --cask leftrk/tap/wordroot"
+                    title="点击复制 Homebrew 安装命令"
+                  >
+                    <code>brew install --cask leftrk/tap/wordroot</code>
+                    <span class="chip-state">复制</span>
+                  </button>
+                  <a href="#wordroot" class="card-jump">详情 ↓</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <hr class="section-divider">
+
+      <!-- =========================================================
+           APP 1: TypeBack
+      ========================================================= -->
+      <section id="typeback" class="app-section">
+        <div class="app-hero container">
+          <div class="app-hero-content">
+            <div class="eyebrow reveal">01 / 输入法状态与自动回切 · v3.0.0 · macOS 14+ · Apple Silicon</div>
+            <div class="hero-title-row reveal">
+              <div class="app-icon-frame large">
+                <img src="assets/typeback-icon.png" alt="TypeBack 图标" width="96" height="96">
+              </div>
+              <h2 class="hero-title">TypeBack</h2>
+            </div>
+            <p class="hero-subtitle reveal">切回英文，不用再多想一次。</p>
+            <p class="hero-description reveal">
+              轻量级 macOS 菜单栏工具。桌面上的一枚浮动光晕圆环实时反映当前中英文状态；
+              中文停顿超时后自动回切英文，也可以用自定义快捷键瞬间切回。
+            </p>
+
+            <div class="install-row reveal">
+              <div class="brew-box">
+                <span class="prompt" aria-hidden="true">$</span>
+                <code>brew install --cask leftrk/tap/typeback</code>
+              </div>
+              <button
+                type="button"
+                class="btn-primary btn-copy"
+                data-copy="brew install --cask leftrk/tap/typeback"
+              >
+                <span class="btn-label">复制安装命令</span>
+              </button>
+              <a
+                href="https://github.com/leftrk/typeback/releases/download/v3.0.0/TypeBack.dmg"
+                class="btn-secondary"
+              >
+                下载 DMG
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive TypeBack Stage -->
+        <div class="stage-section container reveal">
+          <div class="double-bezel stage-bezel">
+            <div class="bezel-core stage-core typeback-stage">
+              <div class="stage-top-bar">
+                <span class="stage-label">实时交互预览 · 点击圆环或按钮体验状态切换</span>
+                <div class="stage-controls">
+                  <button type="button" class="mini-btn" id="tb-toggle-btn">切换 EN / CN</button>
+                  <button type="button" class="mini-btn" id="tb-shortcut-btn">模拟 ⌃Space 回英文</button>
+                </div>
+              </div>
+
+              <div class="tb-canvas">
+                <div class="tb-ring-wrap" id="tb-indicator" role="button" tabindex="0" aria-label="切换 TypeBack 演示状态">
+                  <span class="tb-ripple" id="tb-ripple-1"></span>
+                  <span class="tb-ripple" id="tb-ripple-2"></span>
+                  <span class="tb-glow" id="tb-glow"></span>
+                  <svg class="tb-arc" viewBox="0 0 44 44" aria-hidden="true">
+                    <circle class="tb-arc-track" cx="22" cy="22" r="19" />
+                    <circle class="tb-arc-progress" id="tb-arc-progress" cx="22" cy="22" r="19" />
+                  </svg>
+                  <span class="tb-dial" id="tb-dial">
+                    <span class="tb-glyph" id="tb-glyph">EN</span>
+                  </span>
+                </div>
+                <div class="tb-status-readout">
+                  <p class="tb-status-main" id="tb-status-main">当前输入源：英文（EN）</p>
+                  <p class="tb-status-sub" id="tb-status-sub">
+                    切到中文输入法后，停止打字 2 秒进入倒计时；归零自动切回英文，或随时按 ⌃Space 立即切回。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="stage-caption">
+            3.0.0 起改用系统分布式通知（<code>AppleSelectedInputSourcesChangedNotification</code>）驱动，取消 0.5 秒后台轮询，
+            快速连续切换不丢状态，切 App 与睡眠唤醒时自动补读同步。
+          </p>
+        </div>
+
+        <!-- Privacy Block -->
+        <div class="privacy-block container reveal">
+          <h3>Privacy &amp; Source</h3>
+          <p class="privacy-description">
+            为什么需要「辅助功能」权限？<br>
+            仅用于监听全局快捷键、判断输入空闲时机，以及（可选）屏蔽 Caps Lock 长按大写锁定。<br>
+            TypeBack 不记录你输入的任何字符，不发起网络请求。<br>
+            全部代码开源，你可以直接审查源码或自行编译。
+          </p>
+          <a href="https://github.com/leftrk/typeback" target="_blank" rel="noopener noreferrer" class="github-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="github-icon"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            <span>View on GitHub</span>
+          </a>
+        </div>
+
+        <!-- Features -->
+        <div class="features-block container">
+          <div class="features-header reveal">
+            <h3>Features</h3>
+          </div>
+          <div class="feature-list">
+            <div class="feature-item reveal">
+              <h4>浮动状态指示环</h4>
+              <p>黑白反色圆环搭配冷白光晕与切换水波动画，中英文状态余光即见；全屏应用激活时自动退让，不抢占全屏空间。</p>
+            </div>
+            <div class="feature-item reveal">
+              <h4>通知驱动，零轮询唤醒</h4>
+              <p>使用系统通知监听输入源变化（10ms 级响应），彻底替代定时轮询；外部切回英文或切换 App 时同步取消残留倒计时。</p>
+            </div>
+            <div class="feature-item reveal">
+              <h4>候选框感知与超时可关</h4>
+              <p>检测到输入法候选框可见时自动暂停倒计时，选词不被打断；也可以关闭自动回切，仅保留快捷键一键回英文。</p>
+            </div>
+            <div class="feature-item reveal">
+              <h4>Caps Lock 仅切换输入法</h4>
+              <p>可选拦截 Caps Lock 长按锁定大写状态并重置键盘 LED，同时保留短按切换中英文输入法的系统行为。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="section-divider">
+
+      <!-- =========================================================
+           APP 2: ontop
+      ========================================================= -->
+      <section id="ontop" class="app-section">
+        <div class="app-hero container">
+          <div class="app-hero-content">
+            <div class="eyebrow reveal">02 / 窗口画面置顶 · v1.0.0 · macOS 15+ · Apple Silicon</div>
+            <div class="hero-title-row reveal">
+              <div class="app-icon-frame large">
+                <img src="assets/ontop-icon.png" alt="ontop 图标" width="96" height="96">
+              </div>
+              <h2 class="hero-title">ontop</h2>
+            </div>
+            <p class="hero-subtitle reveal">把一个窗口的画面固定在最上层。</p>
+            <p class="hero-description reveal">
+              写代码查文档、对照参考资料或看视频时，不再被主窗口盖住。
+              ontop 使用系统 ScreenCaptureKit 在原位镜像出目标窗口，不修改他进程窗口，无需关 SIP，也没有常驻后台服务。
+            </p>
+
+            <div class="install-row reveal">
+              <div class="brew-box">
+                <span class="prompt" aria-hidden="true">$</span>
+                <code>brew install --cask leftrk/tap/ontop</code>
+              </div>
+              <button
+                type="button"
+                class="btn-primary btn-copy"
+                data-copy="brew install --cask leftrk/tap/ontop"
+              >
+                <span class="btn-label">复制安装命令</span>
+              </button>
+              <a
+                href="https://github.com/leftrk/ontop/releases/download/v1.0.0/ontop-1.0.0.zip"
+                class="btn-secondary"
+              >
+                下载 ZIP
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive ontop Stage -->
+        <div class="stage-section container reveal">
+          <div class="double-bezel stage-bezel">
+            <div class="bezel-core stage-core ontop-stage">
+              <div class="stage-top-bar">
+                <span class="stage-label">行为示意 · 点击悬浮窗体验「点一下透传 · 移开复原」</span>
+                <div class="stage-controls">
+                  <button type="button" class="mini-btn" id="ot-pin-btn">运行 ontop</button>
+                </div>
+              </div>
+
+              <div class="ot-canvas" id="ot-canvas">
+                <div class="ot-editor">
+                  <div class="ot-win-head">
+                    <span class="ot-dots"><i></i><i></i><i></i></span>
+                    <span>ontop.swift — 主工作区</span>
+                  </div>
+                  <pre class="ot-code"><code><span class="c-muted">// ScreenCaptureKit 原位镜像目标窗口</span>
+<span class="c-key">let</span> stream = SCStream(
+  filter: SCContentFilter(desktopIndependentWindow: target),
+  configuration: configuration,
+  delegate: self
+)
+<span class="c-key">try await</span> stream.startCapture()</code></pre>
+                </div>
+
+                <div class="ot-pinned-win" id="ot-pinned-win" role="button" tabindex="0" aria-label="点击透传到真窗口">
+                  <div class="ot-win-head">
+                    <span class="ot-dots"><i></i><i></i><i></i></span>
+                    <span>参考文档</span>
+                    <span class="ot-badge" id="ot-badge">MIRROR · 置顶中</span>
+                  </div>
+                  <div class="ot-doc-body">
+                    <p class="ot-doc-title">SCContentFilter</p>
+                    <p class="ot-doc-text">点一下画面会隐身并激活真窗口操作；鼠标移开后自动盖回最上层。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="stage-caption">
+            配合 Raycast / Alfred 建一行脚本命令 <code>ontop</code>（silent 模式）：按一下置顶当前窗口，再按一下取消并退出进程。
+          </p>
+        </div>
+
+        <!-- Privacy & Architecture -->
+        <div class="privacy-block container reveal">
+          <h3>Privacy &amp; Architecture</h3>
+          <p class="privacy-description">
+            为什么采用录屏镜像？在 macOS 上不关闭 SIP 时，外部进程无法直接修改其他应用的窗口层级。<br>
+            ontop 仅申请「屏幕录制」一项权限，用于原位镜像你主动选中的窗口。<br>
+            ~450 行单文件 Swift、~350 KB 原生二进制、零后台常驻 —— 取消置顶或关闭目标窗口即彻底退出。
+          </p>
+          <div class="link-row">
+            <a href="https://github.com/leftrk/ontop" target="_blank" rel="noopener noreferrer" class="github-link">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="github-icon"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              <span>View on GitHub</span>
+            </a>
+            <a href="https://leftrk.github.io/ontop/" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+              详细原理页 ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Features -->
+        <div class="features-block container">
+          <div class="features-header reveal">
+            <h3>Features</h3>
+          </div>
+          <div class="feature-list">
+            <div class="feature-item reveal">
+              <h4>三条 CLI 命令</h4>
+              <p><code>ontop</code> 切换当前最前普通窗口置顶；<code>ontop mouse</code> 置顶或切换鼠标指向窗口；<code>ontop off</code> 取消置顶。</p>
+            </div>
+            <div class="feature-item reveal">
+              <h4>点一下透传，移开复原</h4>
+              <p>点击镜像画面时自动隐藏镜像并激活真窗口，方便滚动或选字；鼠标离开后自动重新置顶。</p>
+            </div>
+            <div class="feature-item reveal">
+              <h4>单文件零常驻</h4>
+              <p>没有菜单栏常驻图标、没有后台守护进程。用时拉起，取消置顶或关闭目标窗口即自动退出。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="section-divider">
+
+      <!-- =========================================================
+           APP 3: Wordroot
+      ========================================================= -->
+      <section id="wordroot" class="app-section">
+        <div class="app-hero container">
+          <div class="app-hero-content">
+            <div class="eyebrow reveal">03 / 离线英汉词典与词根 · v17.0 · macOS 13+ · Apple Silicon</div>
+            <div class="hero-title-row reveal">
+              <div class="app-icon-frame large">
+                <img src="assets/wordroot-icon.png" alt="Wordroot 图标" width="96" height="96">
+              </div>
+              <h2 class="hero-title">Wordroot</h2>
+            </div>
+            <p class="hero-subtitle reveal">离线英汉词典，从词根看透单词。</p>
+            <p class="hero-description reveal">
+              原生 SwiftUI 打造的桌面词典 App。内置 167,194 个词条、6,964 个词根词源与 158,162 条词根关联，
+              全部本地 SQLite FTS5 毫秒级检索，离线即用。
+            </p>
+
+            <div class="install-row reveal">
+              <div class="brew-box">
+                <span class="prompt" aria-hidden="true">$</span>
+                <code>brew install --cask leftrk/tap/wordroot</code>
+              </div>
+              <button
+                type="button"
+                class="btn-primary btn-copy"
+                data-copy="brew install --cask leftrk/tap/wordroot"
+              >
+                <span class="btn-label">复制安装命令</span>
+              </button>
+              <a
+                href="https://github.com/leftrk/wordroot-releases/releases/download/v17.0/Wordroot-17.0.dmg"
+                class="btn-secondary"
+              >
+                下载 DMG
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Wordroot Stage -->
+        <div class="stage-section container reveal">
+          <div class="double-bezel stage-bezel">
+            <div class="bezel-core stage-core wordroot-stage">
+              <div class="stage-top-bar">
+                <span class="stage-label">词条卡片示意 · 音节切分 × 词根拆解 × 考试词表</span>
+                <div class="stage-controls">
+                  <button type="button" class="mini-btn is-active" data-word="predict">predict</button>
+                  <button type="button" class="mini-btn" data-word="spectacle">spectacle</button>
+                  <button type="button" class="mini-btn" data-word="first">first</button>
+                </div>
+              </div>
+
+              <div class="wr-canvas" id="wr-canvas">
+                <div class="wr-word-head">
+                  <div>
+                    <h4 class="wr-word" id="wr-word">predict</h4>
+                    <div class="wr-syllables" id="wr-syllables">
+                      <span>pre / dict</span>
+                      <span class="wr-sep">·</span>
+                      <span class="wr-ipa">/prɪˈdɪkt/</span>
+                    </div>
+                  </div>
+                  <div class="wr-tags" id="wr-tags">
+                    <span>口语</span><span>CET-4</span><span>TOEFL</span><span>GRE</span>
+                  </div>
+                </div>
+                <p class="wr-def" id="wr-def">v. 预言，预测，预告</p>
+                <div class="wr-roots" id="wr-roots">
+                  <div class="wr-root-pill"><strong>pre-</strong> 在…之前（before）</div>
+                  <div class="wr-root-pill"><strong>dict</strong> 说，言（to say, speak）</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="stage-caption">
+            Homebrew Cask 安装完成后自动移除 <code>com.apple.quarantine</code> 隔离属性，双击即可直接打开。
+          </p>
+        </div>
+
+        <!-- Privacy & Data -->
+        <div class="privacy-block container reveal">
+          <h3>100% Offline &amp; Private</h3>
+          <p class="privacy-description">
+            词库完整内置于安装包，不依赖任何在线 API，不发起网络请求。<br>
+            不收集个人使用记录、无任何追踪或广告 SDK，偏好设置仅保存在本机。<br>
+            词典数据仅供个人学习与教育用途。
+          </p>
+          <div class="link-row">
+            <a href="https://github.com/leftrk/wordroot-releases" target="_blank" rel="noopener noreferrer" class="github-link">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="github-icon"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              <span>Releases &amp; Info</span>
+            </a>
+            <a href="https://leftrk.github.io/wordroot-pages/support.html" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+              支持页
+            </a>
+            <a href="https://leftrk.github.io/wordroot-pages/privacy.html" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+              隐私政策
+            </a>
+          </div>
+        </div>
+
+        <!-- Features -->
+        <div class="features-block container">
+          <div class="features-header reveal">
+            <h3>Features</h3>
+          </div>
+          <div class="feature-list">
+            <div class="feature-item reveal">
+              <h4>词根词源拆解</h4>
+              <p>收录 6,964 个词根与 158,162 条词根关联，从前缀、词根、后缀拆解单词来源，一次记住一串同根词。</p>
+            </div>
+            <div class="feature-item reveal">
+              <h4>音节切分与美式 KK 音标</h4>
+              <p>基于音标的辅元音节拆分对照拼写与读音（如 <code>fir / st</code> · <code>fɜr / st</code>），配合系统本地语音朗读。</p>
+            </div>
+            <div class="feature-item reveal">
+              <h4>多选词表筛选与连续刷词</h4>
+              <p>支持口语高频、四六级、考研、专四/八、托福、雅思、GRE 多选并集过滤；空查询直接浏览词表，详情页上下滑动刷词。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="section-divider">
+
+      <!-- =========================================================
+           Unified Homebrew Guide
+      ========================================================= -->
+      <section id="homebrew" class="homebrew-section">
+        <div class="container">
+          <div class="homebrew-header reveal">
+            <div class="eyebrow">Homebrew Cask · 统一分发与升级</div>
+            <h2>一条命令，统一维护。</h2>
+            <p class="homebrew-sub">
+              三款软件均已签名并经 Apple 公证，仅包含 Apple Silicon（<code>arm64</code>）原生构建，
+              通过 <code>leftrk/homebrew-tap</code> 统一发布。
+            </p>
+          </div>
+
+          <div class="double-bezel terminal-bezel reveal">
+            <div class="bezel-core terminal-card">
+              <div class="terminal-row">
+                <div>
+                  <span class="terminal-label">1. 添加 Tap（首次需要）</span>
+                  <pre><code>brew tap leftrk/tap</code></pre>
+                </div>
+                <button type="button" class="mini-btn btn-copy" data-copy="brew tap leftrk/tap">
+                  <span class="btn-label">复制</span>
+                </button>
+              </div>
+              <div class="terminal-row">
+                <div>
+                  <span class="terminal-label">2. 安装全部或单个软件</span>
+                  <pre><code>brew install --cask leftrk/tap/typeback leftrk/tap/ontop leftrk/tap/wordroot</code></pre>
+                </div>
+                <button
+                  type="button"
+                  class="mini-btn btn-copy"
+                  data-copy="brew install --cask leftrk/tap/typeback leftrk/tap/ontop leftrk/tap/wordroot"
+                >
+                  <span class="btn-label">复制</span>
+                </button>
+              </div>
+              <div class="terminal-row">
+                <div>
+                  <span class="terminal-label">3. 统一升级</span>
+                  <pre><code>brew upgrade --cask typeback ontop wordroot</code></pre>
+                </div>
+                <button
+                  type="button"
+                  class="mini-btn btn-copy"
+                  data-copy="brew upgrade --cask typeback ontop wordroot"
+                >
+                  <span class="btn-label">复制</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <p class="homebrew-note reveal">
+            首次安装后如系统提示权限要求：TypeBack 需开启「辅助功能」，ontop 需开启「屏幕与系统音频录制」，Wordroot 无需任何额外权限。
+            中国大陆网络如 Brew 拉取较慢，可先设置本地 HTTP/SOCKS 代理。
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <a href="#top" class="footer-brand">
+            <span class="brand-dot" aria-hidden="true"></span>
+            <span>leftrk</span>
+          </a>
+          <p class="footer-tagline">原生 macOS 小工具集 · Apple Silicon</p>
+        </div>
+        <div class="footer-section">
+          <h4>软件</h4>
+          <ul>
+            <li><a href="#typeback">TypeBack (v3.0.0)</a></li>
+            <li><a href="#ontop">ontop (v1.0.0)</a></li>
+            <li><a href="#wordroot">Wordroot (v17.0)</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>分发与联系</h4>
+          <ul>
+            <li><a href="https://github.com/leftrk/homebrew-tap" target="_blank" rel="noopener noreferrer">leftrk/homebrew-tap</a></li>
+            <li><a href="https://github.com/leftrk" target="_blank" rel="noopener noreferrer">GitHub @leftrk</a></li>
+            <li><a href="mailto:tulingjiaoyu@gmail.com">tulingjiaoyu@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 leftrk. Distributed via Homebrew Cask.</p>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">已复制到剪贴板</div>
+  <script src="app.js"></script>
+</body>
+</html>

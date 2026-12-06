@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024" width="1024" height="1024">
+  <title>ontop</title>
+  <!-- 三个颜色：白底、蓝、红 -->
+  <rect width="1024" height="1024" fill="#FFFFFF"/>
+
+  <!-- 电脑鼠标的样子：红色是前端按键，线甩向右上角。
+       蓝色后半截是一颗朝左下的老鼠头：大耳朵、小眼睛、尖鼻子、胡须 -->
+  <g transform="translate(517 585) scale(1.05) rotate(45)">
+    <!-- 线 -->
+    <path d="M 0 -140 C 0 -230 70 -250 70 -330 S -40 -430 -40 -490 S -90 -570 -125 -545"
+          fill="none" stroke="#E63946" stroke-width="18" stroke-linecap="round"/>
+
+    <!-- 耳朵 -->
+    <circle cx="-72" cy="158" r="64" fill="#2455D6"/>
+    <circle cx="72" cy="158" r="64" fill="#2455D6"/>
+
+    <!-- 又窄又长的脑袋和尖鼻子 -->
+    <ellipse cx="0" cy="175" rx="67" ry="108" fill="#2455D6"/>
+    <path d="M -28 249 L 0 324 L 28 249 Z" fill="#2455D6"/>
+
+    <!-- 一道白缝 -->
+    <rect x="-160" y="60" width="320" height="24" fill="#FFFFFF"/>
+
+    <!-- 红色前端：按键、分缝、滚轮 -->
+    <path d="M -160 0 A 160 160 0 0 1 160 0 L 150.5 60 L -150.5 60 Z" fill="#E63946"/>
+    <rect x="-7" y="-150" width="14" height="210" rx="7" fill="#FFFFFF"/>
+    <rect x="-26" y="-70" width="52" height="100" rx="26" fill="#FFFFFF"/>
+
+    <!-- 小眼睛 -->
+    <circle cx="-26" cy="234" r="10" fill="#FFFFFF"/>
+    <circle cx="26" cy="234" r="10" fill="#FFFFFF"/>
+
+    <!-- 鼻头 -->
+    <circle cx="0" cy="315" r="10" fill="#E63946"/>
+
+    <!-- 胡须，每边三根 -->
+    <path d="M -17 260 L -114 284 M -17 260 L -95 327 M -17 260 L -66 354
+             M 17 260 L 114 284 M 17 260 L 95 327 M 17 260 L 66 354"
+          fill="none" stroke="#2455D6" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>
